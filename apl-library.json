@@ -1,20 +1,20 @@
 {
-  "name": "plaster",
-  "package": "plaster",
-  "version": "1.0.0",
-  "title": "مكتبة plaster — مكتبة plaster للغة APL للغة APL",
-  "description": "مكتبة plaster للغة APL. كلمات عربية للغة APL تلف حزمة plaster.",
-  "entry": "plaster_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "plaster"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "plaster"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-plaster"
+ "name": "plaster",
+ "package": "plaster",
+ "version": "1.0.0",
+ "title": "مكتبة plaster للغة APL",
+ "description": "مكتبة plaster للغة APL. كلمات عربية للغة APL تلف حزمة plaster.",
+ "entry": "plaster_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "plaster"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "plaster"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-plaster"
 }
