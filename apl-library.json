@@ -3,7 +3,7 @@
  "package": "plaster",
  "version": "1.0.0",
  "title": "مكتبة plaster للغة APL",
- "description": "مكتبة plaster للغة APL. كلمات عربية للغة APL تلف حزمة plaster.",
+ "description": "واجهة موحّدة لتحميل ملفات الإعداد بأسماء عربية: البروتوكولات والمحمّلات.",
  "entry": "plaster_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
